@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/internal/adapter/repository/log_sensor_pg.go" value="69000ad6-44eb-48fd-9ff0-6dc33f445ec3" />
+  </component>
+</project>
